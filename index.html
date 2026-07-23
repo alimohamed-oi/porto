@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIMBO — UI/UX Designer</title>
+<meta name="description" content="BIMBO — UI/UX Designer. An interactive wall of vintage televisions, each one a project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ambient dust / grain layer -->
+  <div class="dust-layer" id="dustLayer" aria-hidden="true"></div>
+
+  <div class="vignette" aria-hidden="true"></div>
+
+  <main class="room">
+
+    <header class="intro" id="intro">
+      <p class="intro__eyebrow">Portfolio &mdash; Signal Found</p>
+      <h1 class="intro__title">BIMBO</h1>
+      <p class="intro__sub">UI/UX Designer &nbsp;·&nbsp; scroll is optional, curiosity isn&rsquo;t</p>
+    </header>
+
+    <!-- the pyramid of televisions is rendered here by js/main.js,
+         using the composition defined in js/layout.js -->
+    <section class="tv-wall" id="tvWall" aria-label="Television wall of projects">
+      <div class="stage" id="stage"></div>
+      <div class="stage-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="floor" aria-hidden="true">
+      <div class="floor__text" id="floorText" data-text="BIMBO">BIMBO</div>
+      <div class="floor__reflection" id="floorReflection" data-text="BIMBO" aria-hidden="true">BIMBO</div>
+      <div class="floor__sheen"></div>
+    </section>
+
+    <footer class="credits">
+      <span>Tune to a channel</span>
+      <span class="dot">&bull;</span>
+      <span>© 2026 BIMBO</span>
+    </footer>
+
+  </main>
+
+  <!-- lightbox used when a TV is clicked, before the real navigation fires -->
+  <div class="crt-transition" id="crtTransition" aria-hidden="true"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
